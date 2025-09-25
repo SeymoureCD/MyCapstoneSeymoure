@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Quiz - Launch Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0b0c10;
+      color: #c5c6c7;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      color: #66fcf1;
+    }
+    img {
+      max-width: 250px;
+      border-radius: 12px;
+      margin: 10px;
+    }
+    form {
+      margin-top: 20px;
+      text-align: left;
+      display: inline-block;
+    }
+    label {
+      font-weight: bold;
+      color: #45a29e;
+    }
+  </style>
+</head>
+<body>
+  <h1>🌌 Space Quiz</h1>
+  <p>Welcome, astronaut! Answer the questions below and hit "Launch" 🚀 to see your results.</p>
+
+  <!-- Images -->
+  <a href="https://en.wikipedia.org/wiki/Planet"><img src="images/planets.jpg" alt="Planets collage"></a>
+  <a href="https://en.wikipedia.org/wiki/Soyuz"><img src="images/soyuz.jpg" alt="Soyuz rocket launch"></a>
+
+  <!-- Start of form -->
+  <form action="results.html" method="get">
+    
+    <!-- Text input -->
+    <label for="name">Your Astronaut Name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Commander Nova" required><br><br>
+    
+    <!-- Select field -->
+    <label for="planet">Favorite Planet:</label><br>
+    <select id="planet" name="planet">
+      <option value="mars">Mars</option>
+      <option value="jupiter">Jupiter</option>
+      <option value="saturn">Saturn</option>
+    </select><br><br>
+    
+    <!-- Radio buttons -->
+    <label>Pick your space vehicle:</label><br>
+    <input type="radio" id="shuttle" name="ship" value="shuttle">
+    <label for="shuttle">Space Shuttle</label><br>
+    <input type="radio" id="soyuz" name="ship" value="soyuz">
+    <label for="soyuz">Soyuz</label><br>
+    <input type="radio" id="dragon" name="ship" value="dragon">
+    <label for="dragon">Dragon</label><br><br>
+    
+    <!-- Other input -->
+    <label for="launchdate">Preferred Launch Date:</label><br>
+    <input type="date" id="launchdate" name="launchdate"><br><br>
+
+    <!-- Pattern-based validation -->
+    <label for="code">Enter secret launch code (4 digits):</label><br>
+    <input type="text" id="code" name="code" pattern="[0-9]{4}" required placeholder="1234"><br><br>
+    
+    <!-- Submit -->
+    <input type="submit" value="🚀 Launch">
+  </form>
+
+  <!-- Commented-out line -->
+  <!-- <p>This line is commented out and won’t show on the page.</p> -->
+
+</body>
+</html>
